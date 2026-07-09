@@ -1,0 +1,1 @@
+Desarrollar un asistente inteligente que busque ofertas de empleo, elimine duplicados, las compare con mi hoja de vida y presente únicamente las oportunidades con mayor probabilidad de éxito.
